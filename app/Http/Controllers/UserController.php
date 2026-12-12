@@ -46,8 +46,6 @@ class UserController extends Controller
     public function show(Request $request) : JsonResponse
     {
         try {
-            $user = $request->user();
-
             return (new UserResource($request->user()))->response()->setStatusCode(200);
         } catch (\Throwable $e) {
             return $this->onError(500, $e->getMessage());

@@ -50,13 +50,13 @@ class EmployeeRepository
             $this->model->id = $data['emp_id'];
             $this->model->name_prefix = $data['name_prefix'];
             $this->model->first_name = $data['first_name'];
-            $this->model->middle_initial = $data['middle_initial'];
+            $this->model->middle_initial = $data['middle_initial'] ?? null;
             $this->model->last_name = $data['last_name'];
             $this->model->gender = $data['gender'];
             $this->model->e_mail = $data['e_mail'];
             $this->model->fathers_name = $data['fathers_name'];
             $this->model->mothers_name = $data['mothers_name'];
-            $this->model->mothers_maiden_name = $data['mothers_maiden_name'];
+            $this->model->mothers_maiden_name = $data['mothers_maiden_name'] ?? null;
             $this->model->date_of_birth = \Carbon\Carbon::parse($data['date_of_birth'])->format('Y-m-d');
             $this->model->date_of_joining = \Carbon\Carbon::parse($data['date_of_joining'])->format('Y-m-d');
             $this->model->salary = $data['salary'];
@@ -96,8 +96,8 @@ class EmployeeRepository
             $this->model->fathers_name = $data['fathers_name'] ?? $this->model->fathers_name;
             $this->model->mothers_name = $data['mothers_name'] ?? $this->model->mothers_name;
             $this->model->mothers_maiden_name = $data['mothers_maiden_name'] ?? $this->model->mothers_maiden_name;
-            $this->model->date_of_birth = $data['date_of_birth'] ? \Carbon\Carbon::parse($data['date_of_birth'])->format('Y-m-d') : $this->model->date_of_birth;
-            $this->model->date_of_joining = $data['date_of_birth'] ? \Carbon\Carbon::parse($data['date_of_joining'])->format('Y-m-d') : $this->model->date_of_joining;
+            $this->model->date_of_birth = !empty($data['date_of_birth']) ? \Carbon\Carbon::parse($data['date_of_birth'])->format('Y-m-d') : $this->model->date_of_birth;
+            $this->model->date_of_joining = !empty($data['date_of_joining']) ? \Carbon\Carbon::parse($data['date_of_joining'])->format('Y-m-d') : $this->model->date_of_joining;
             $this->model->salary = $data['salary'] ?? $this->model->salary;
             $this->model->ssn = $data['ssn'] ?? $this->model->ssn;
             $this->model->phone_no = $data['phone_no'] ?? $this->model->phone_no;

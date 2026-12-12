@@ -114,11 +114,11 @@ class EmployeeController extends Controller
     /**
      * Update the specified resource in storage.
      *
-     * @param  \App\Http\Requests\StoreEmployeeRequest  $request
+     * @param  \App\Http\Requests\UpdateEmployeeRequest  $request
      * @param  int  $id
      * @return  \Illuminate\Http\JsonResponse
      */
-    public function update(UpdateEmployeeRequest $request, $id)//: JsonResponse
+    public function update(UpdateEmployeeRequest $request, $id): JsonResponse
     {
         try {
             $request->request->remove('id');
@@ -140,7 +140,7 @@ class EmployeeController extends Controller
      * @param  int  $id
      * @return  \Illuminate\Http\JsonResponse
      */
-    public function destroy($id)//: JsonResponse
+    public function destroy($id): JsonResponse
     {
         try {
             $employee = Employee::findOrFail($id);

@@ -24,8 +24,8 @@ class UpdateEmployeeRequest extends FormRequest
     public function rules()
     {
         return [
-            'name_prefix' => 'sometimes|nullable|string|max:10',
-            'first_name' => 'sometimes|nullable|string|max:255',
+            'name_prefix' => 'sometimes|required|string|max:10',
+            'first_name' => 'sometimes|required|string|max:255',
             'middle_initial' => 'sometimes|required|string|size:1',
             'last_name' => 'sometimes|required|string|max:255',
             'gender' => 'sometimes|required|string|size:1',

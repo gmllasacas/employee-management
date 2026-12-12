@@ -87,7 +87,7 @@ trait Helper
                         return Str::slug($tag, '_');
                     }, $row);
                     $header = $row;
-                }else{
+                }elseif(count($row) === count($header)){
                     $data[] = array_combine($header, $row);
                 }
             }
