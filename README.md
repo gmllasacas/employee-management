@@ -1,3 +1,15 @@
+# Laravel Backend Case
+
+![PHP](https://img.shields.io/badge/PHP-%5E7.3%20%7C%20%5E8.0-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-%5E8.54-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Sanctum](https://img.shields.io/badge/Auth-Laravel%20Sanctum-FF2D20?style=flat&logo=laravel&logoColor=white)
+
+English | [Español](README.es.md)
+
+> **Note:** This project was created as a technical challenge for a job application.
+
+A Laravel 8 backend application and REST API for employee management with CSV data import, role-based access control using Laravel Sanctum, and Blade views for listing and managing employee records.
+
 # Core Requirements
 
 1. Create a database migration to import the provided employee_data.csv file
