@@ -29,7 +29,7 @@ A Laravel 8 backend application and REST API for employee management with CSV da
 
 1. Clone the repository
 ```
-git clone https://github.com/gmllasacas/laravel_backend_case.git
+git clone https://github.com/gmllasacas/employee-management.git
 ```
 
 2. Generate vendor files
